@@ -1,7 +1,6 @@
 import { View, Text, Image, Linking, TouchableOpacity } from 'react-native';
 
 function App(){
-    let nome = 'Joseffe';
     let img = 'https://media.licdn.com/dms/image/v2/D4D03AQHrtX0fe5QOJg/profile-displayphoto-shrink_200_200/B4DZc4R3P1GUAc-/0/1748995897701?e=2147483647&v=beta&t=joD7a1Jo5P12rODSJBN2-yWK3z87YfPjyJiQMwxjluw';
 
     const abrirLink = () => {
