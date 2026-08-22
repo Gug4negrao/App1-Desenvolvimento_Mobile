@@ -23,7 +23,7 @@ Pré-requisitos: [Node.js](https://nodejs.org/) e o app [Expo Go](https://expo.d
 
 \`\`\`bash
 # Clone o repositório
-git clone [https://github.com/seu-usuario/sobre-mim.git](https://github.com/Gug4negrao/App1-Desenvolvimento_Mobile.git)
+git clone [https://github.com/Gug4negrao/App1-Desenvolvimento_Mobile.git](https://github.com/Gug4negrao/App1-Desenvolvimento_Mobile.git)
 
 # Acesse a pasta do projeto
 cd sobre-mim
