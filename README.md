@@ -2,7 +2,7 @@
 
 Aplicativo **"Sobre Mim"** desenvolvido em **React Native** para a disciplina de **Desenvolvimento Mobile**.
 
-O app apresenta uma tela simples com informações pessoais — foto, nome, breve descrição, redes sociais e/ou contato — como exercício prático de construção de interfaces mobile com componentes nativos.
+O app apresenta uma tela simples com informações pessoais, foto, nome, breve descrição, redes sociais e/ou contato, como exercício prático de construção de interfaces mobile com componentes nativos.
 
 ## ✨ Funcionalidades
 
@@ -33,11 +33,3 @@ npx expo start
 \`\`\`
 
 Após iniciar, escaneie o QR Code exibido no terminal com o app **Expo Go** para visualizar o aplicativo no seu dispositivo.
-
-## 🎓 Contexto acadêmico
-
-Projeto desenvolvido como atividade avaliativa da disciplina **Desenvolvimento Mobile**.
-
-## 📄 Licença
-
-Este projeto está sob a licença MIT.
